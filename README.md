@@ -5,7 +5,7 @@ I explore the dark universe through theory, computation and observation.
 
 **Interests:** theoretical and computational cosmology · dark matter · astroparticle physics · gravitational waves · dark energy · ffective field theory · large-scale structure
 
-**Tools:** Python · JAX · C/C++ · MATLAB · BlackJAX · Astropy · LaTeX · Linux
+**Tools:** Python · JAX · BlackJAX · LaTeX · Linux
 
 🎓 Looking for MSc opportunities in theoretical cosmology and astroparticle physics
 
