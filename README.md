@@ -1,8 +1,12 @@
+# Hi, I'm Ayush Singh
 
-- ⚡ Fun fact:
-- 
+4th-year Integrated M.Sc. Physics student (minor in Mathematics and Computing) at Birla Institute of Technology, Mesra, India.
+I explore the dark universe through theory, computation and observation.
 
-<!---
-AyushSinghAca/AyushSinghAca is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Interests:** theoretical and computational cosmology · dark matter · astroparticle physics · gravitational waves · dark energy · ffective field theory · large-scale structure
+
+**Tools:** Python · JAX · C/C++ · MATLAB · BlackJAX · Astropy · LaTeX · Linux
+
+🎓 Looking for MSc opportunities in theoretical cosmology and astroparticle physics
+
+📫 [Email](mailto:ayushacasingh@gmail.com)
