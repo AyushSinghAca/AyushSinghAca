@@ -1,6 +1,6 @@
 # Hi, I'm Ayush Singh
 
-4th-year Integrated M.Sc. Physics student (minor in Mathematics and Computing) at Birla Institute of Technology, Mesra, India.
+4th-year Physics student (minor in Mathematics and Computing) at Birla Institute of Technology, Mesra, India.
 I explore the dark universe through theory, computation and observation.
 
 **Interests:** theoretical and computational cosmology · dark matter · astroparticle physics · gravitational waves · dark energy · effective field theory · large-scale structure
